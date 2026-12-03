@@ -17,4 +17,4 @@ Y pensando en más objetos giratorios se me ha ocurrido si alguien habrá probad
 ![[pottery.gif]]
 *(gif que he editado para intentar que se vea siempre el mismo lado de la cerámica)(cal donar-li una volteta)*
 
-(siento haber empezado con el término aliasing y al final no haberlo usado en todo el post((me sonaba bien y tiene sentido pero falta elaborar)tengo sueño))
+(siento haber empezado con el término aliasing y al final no haberlo usado en todo el post((me sonaba bien y tiene sentido pero falta elaborar)(me está fallando la subida de las imágenes a la web así que en la versión pdf será una foto estática)tengo sueño))
