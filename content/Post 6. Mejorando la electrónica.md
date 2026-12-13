@@ -1,4 +1,4 @@
-Para poder construir el experimento explicado en el [[Post 4. Pro-Aliasing !!]], había algunos aspectos que debía arreglar de mi prototipo actual.
+Para poder construir el experimento explicado en el [[Post 5. Pro-Aliasing !!]], había algunos aspectos que debía arreglar de mi prototipo actual.
 
 En primer lugar, como de momento no necesito grabar vídeo he decidido prescindir del ESP32-CAM y controlar todo desde el Arduino UNO. Pensaba que con sus 5V de potencia sería suficiente para hacer algunos tests.
 
