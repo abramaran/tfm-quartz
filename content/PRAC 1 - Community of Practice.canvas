@@ -1,0 +1,1461 @@
+{
+  "nodes": [
+    {
+      "id": "f02e57452c94bcca",
+      "type": "group",
+      "x": 1377,
+      "y": -1920,
+      "width": 2763,
+      "height": 2356,
+      "label": "References"
+    },
+    {
+      "id": "295aa090986288db",
+      "type": "group",
+      "x": -2320,
+      "y": -695,
+      "width": 1140,
+      "height": 1067,
+      "color": "#4b7272",
+      "label": "Visual lexicon for OSOM"
+    },
+    {
+      "id": "339465d0e8945d83",
+      "type": "group",
+      "x": 2490,
+      "y": -1040,
+      "width": 1392,
+      "height": 849,
+      "label": "Op Art"
+    },
+    {
+      "id": "68686ca739e3fba9",
+      "type": "group",
+      "x": 1620,
+      "y": -1840,
+      "width": 1725,
+      "height": 570,
+      "label": "Makers"
+    },
+    {
+      "id": "d72a45ccbcae6377",
+      "type": "group",
+      "x": 2058,
+      "y": -1120,
+      "width": 872,
+      "height": 960,
+      "label": "Strobe effect"
+    },
+    {
+      "id": "2d2dc6f88c49f24a",
+      "type": "group",
+      "x": 1377,
+      "y": -54,
+      "width": 1703,
+      "height": 490,
+      "label": "3D projection"
+    },
+    {
+      "id": "90b3072bdfec4a09",
+      "type": "group",
+      "x": -1050,
+      "y": -240,
+      "width": 1249,
+      "height": 590,
+      "color": "1",
+      "label": "Topics"
+    },
+    {
+      "id": "8a8d497499a646eb",
+      "type": "group",
+      "x": -973,
+      "y": 520,
+      "width": 1095,
+      "height": 580,
+      "color": "4",
+      "label": "How"
+    },
+    {
+      "id": "d2afaee7267d827a",
+      "type": "group",
+      "x": 3440,
+      "y": -960,
+      "width": 480,
+      "height": 1296,
+      "label": "Cinetic sculptures"
+    },
+    {
+      "id": "b98664221aac4e5e",
+      "type": "group",
+      "x": 550,
+      "y": 0,
+      "width": 610,
+      "height": 600,
+      "color": "5",
+      "label": "Places"
+    },
+    {
+      "id": "a856e2d2b90e48b5",
+      "type": "group",
+      "x": 480,
+      "y": -695,
+      "width": 725,
+      "height": 455,
+      "color": "3",
+      "label": "Actions"
+    },
+    {
+      "id": "6d7e837ef55966a7",
+      "type": "group",
+      "x": -520,
+      "y": -960,
+      "width": 505,
+      "height": 439,
+      "color": "6",
+      "label": "Reduced Reality"
+    },
+    {
+      "id": "927f327db3b5fadd",
+      "type": "group",
+      "x": 1400,
+      "y": -695,
+      "width": 440,
+      "height": 380,
+      "label": "Reduced Reality Headset"
+    },
+    {
+      "id": "8c3851598d6847f9",
+      "type": "text",
+      "text": "Net-art",
+      "x": -800,
+      "y": 10,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "d8be8b1ae70142c3",
+      "type": "text",
+      "text": "Open Source",
+      "x": -500,
+      "y": 50,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "012a7b1ab6644ce2",
+      "type": "text",
+      "text": "Fashion",
+      "x": -500,
+      "y": 150,
+      "width": 160,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "58532a5566064d01",
+      "type": "text",
+      "text": "Tool as extension of self",
+      "x": -550,
+      "y": 260,
+      "width": 210,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "28b9ae08704b231c",
+      "type": "text",
+      "text": "Soft shadows",
+      "x": -1901,
+      "y": -307,
+      "width": 163,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "698ca8b3f2381f6f",
+      "type": "text",
+      "text": "Greyish blue, yellow, red accents",
+      "x": -2109,
+      "y": -50,
+      "width": 173,
+      "height": 87,
+      "color": "#4b7272"
+    },
+    {
+      "id": "8ef463daac44293c",
+      "type": "text",
+      "text": "Floating",
+      "x": -2084,
+      "y": -355,
+      "width": 123,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "6b11c3a7af6e4e73",
+      "type": "text",
+      "text": "Gen X Soft Club",
+      "x": -1848,
+      "y": -37,
+      "width": 203,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "0179f9242818c21d",
+      "type": "text",
+      "text": "Angular",
+      "x": -2084,
+      "y": -277,
+      "width": 123,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "f41880d3947749dd",
+      "type": "text",
+      "text": "Conspiracy",
+      "x": -660,
+      "y": -150,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "415ead4a8a964f3c",
+      "type": "text",
+      "text": "Digital surveillance",
+      "x": -1020,
+      "y": -110,
+      "width": 220,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "3828b1f28b634e7b",
+      "type": "text",
+      "text": "What seems forbidden",
+      "x": -543,
+      "y": 570,
+      "width": 220,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "c965861f5e1b407b",
+      "type": "text",
+      "text": "MAGIC",
+      "x": -913,
+      "y": 870,
+      "width": 160,
+      "height": 60,
+      "color": "#00ff00"
+    },
+    {
+      "id": "b36f80677068412c",
+      "type": "text",
+      "text": "Unexpected cause-effect",
+      "x": -646,
+      "y": 870,
+      "width": 253,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "94dea989284743a4",
+      "type": "text",
+      "text": "Perception",
+      "x": -643,
+      "y": 770,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "ba3d8b5558d29be1",
+      "type": "text",
+      "text": "Glitch in reality",
+      "x": -646,
+      "y": 970,
+      "width": 253,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "40cbfec642b44eb4",
+      "type": "text",
+      "text": "Hyperaesthesia",
+      "x": -960,
+      "y": -210,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "99d2efb78c7741d0",
+      "type": "text",
+      "text": "Holography",
+      "x": -73,
+      "y": 1000,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "51066d140a2d4fa9",
+      "type": "text",
+      "text": "Ciclorama/gradient",
+      "x": -1720,
+      "y": -307,
+      "width": 178,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "8a2681c9a49ab63c",
+      "type": "text",
+      "text": "Low-high tech",
+      "x": -1608,
+      "y": 145,
+      "width": 155,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "2a0a40f62439124b",
+      "type": "text",
+      "text": "Maker philosophy",
+      "x": -1617,
+      "y": 252,
+      "width": 173,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "54db3dc11cf296d9",
+      "type": "text",
+      "text": "Editorial",
+      "x": -1585,
+      "y": -37,
+      "width": 109,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "71cf2d562d0dd56d",
+      "type": "text",
+      "text": "90-2000s",
+      "x": -1802,
+      "y": 70,
+      "width": 111,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "7a1f52d1a26be338",
+      "type": "text",
+      "text": "Studio lighting",
+      "x": -1439,
+      "y": -277,
+      "width": 163,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "7f9e649f26ddf530",
+      "type": "text",
+      "text": "Rect light",
+      "x": -1330,
+      "y": -414,
+      "width": 108,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "053c3f412cb96f7b",
+      "type": "text",
+      "text": "Front light",
+      "x": -1418,
+      "y": -199,
+      "width": 121,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "78b47dbc97d0efb6",
+      "type": "text",
+      "text": "Aluminum",
+      "x": -2084,
+      "y": -615,
+      "width": 123,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "eb979ee0c604e206",
+      "type": "text",
+      "text": "Specular",
+      "x": -1843,
+      "y": -534,
+      "width": 123,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "6af4ec596bdf7a1f",
+      "type": "text",
+      "text": "Clean",
+      "x": -2259,
+      "y": -545,
+      "width": 86,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "bf3187012579f984",
+      "type": "text",
+      "text": "Glass",
+      "x": -2084,
+      "y": -545,
+      "width": 86,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "8068b27a2e11de4b",
+      "type": "text",
+      "text": "Glossy plastic",
+      "x": -2084,
+      "y": -474,
+      "width": 143,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "8ac39c532f320190",
+      "type": "text",
+      "text": "Portrait",
+      "x": -1358,
+      "y": 50,
+      "width": 123,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "07d4426a98872c6a",
+      "type": "text",
+      "text": "Un-art",
+      "x": 1027,
+      "y": -551,
+      "width": 107,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "7c5af419b25e9113",
+      "type": "text",
+      "text": "Event score",
+      "x": 1020,
+      "y": -431,
+      "width": 121,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "4fabf28155860ae0",
+      "type": "text",
+      "text": "Happening",
+      "x": 1020,
+      "y": -331,
+      "width": 121,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "e467653cec9041b1",
+      "type": "text",
+      "text": "Fluxus",
+      "x": 774,
+      "y": -551,
+      "width": 107,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "16cc658b4ec64f34",
+      "type": "text",
+      "text": "Body perception",
+      "x": -250,
+      "y": 150,
+      "width": 165,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "72f5242681404a92",
+      "type": "text",
+      "text": "Learning",
+      "x": -250,
+      "y": -150,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "6f4d9dfaa64f45d9",
+      "type": "text",
+      "text": "CURIOSITY",
+      "x": -15,
+      "y": -20,
+      "width": 160,
+      "height": 60,
+      "color": "#ff0000"
+    },
+    {
+      "id": "1321d05bacac4ea2",
+      "type": "text",
+      "text": "Dark-rides",
+      "x": 900,
+      "y": 150,
+      "width": 160,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "b6565d616f4c4776",
+      "type": "text",
+      "text": "IMMERSION",
+      "x": 600,
+      "y": 200,
+      "width": 160,
+      "height": 60,
+      "color": "#00fffb"
+    },
+    {
+      "id": "304b1d80aa0c472e",
+      "type": "text",
+      "text": "Theater",
+      "x": 900,
+      "y": 250,
+      "width": 160,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "713c7b65ac1b4ad4",
+      "type": "text",
+      "text": "Multiplayer",
+      "x": 600,
+      "y": 50,
+      "width": 160,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "86cf3e4dbf5446a4",
+      "type": "text",
+      "text": "VR",
+      "x": 900,
+      "y": 410,
+      "width": 160,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "a61e862fc5720b73",
+      "type": "text",
+      "text": "Satire",
+      "x": 547,
+      "y": -659,
+      "width": 107,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "3c94143e0a164486",
+      "type": "text",
+      "text": "Volumetric",
+      "x": -343,
+      "y": 770,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "9b87df74f1564e86",
+      "type": "text",
+      "text": "Tech for good",
+      "x": -500,
+      "y": -50,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "cb6cf78ca9104caf",
+      "type": "text",
+      "text": "Lenticular film",
+      "x": -73,
+      "y": 900,
+      "width": 165,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "d38a8a4f2a4f456e",
+      "type": "text",
+      "text": "3D-projection",
+      "x": -73,
+      "y": 800,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "5276464fbc8a44f1",
+      "type": "text",
+      "text": "Break-preconceptions",
+      "x": -243,
+      "y": 570,
+      "width": 220,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "75d694f5595be0d4",
+      "type": "text",
+      "text": "Reduced Reality",
+      "x": -492,
+      "y": -920,
+      "width": 169,
+      "height": 54,
+      "color": "6"
+    },
+    {
+      "id": "55d0ea6ca8dd913e",
+      "type": "text",
+      "text": "Augmented Reality",
+      "x": -496,
+      "y": -739,
+      "width": 173,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "8fe359927b27a769",
+      "type": "text",
+      "text": "Humor",
+      "x": 774,
+      "y": -659,
+      "width": 107,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "4ea2da9dccd9d382",
+      "type": "text",
+      "text": "PLAY",
+      "x": 547,
+      "y": -503,
+      "width": 107,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "1ab65e4143905a41",
+      "type": "text",
+      "text": "Sensory deprivation",
+      "x": -465,
+      "y": -629,
+      "width": 198,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "id": "1e81be8490f3faf7",
+      "type": "text",
+      "text": "Op-Art",
+      "x": -199,
+      "y": -631,
+      "width": 104,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "5a7cd080944fba9a",
+      "type": "text",
+      "text": "Stroboscopic effect",
+      "x": -249,
+      "y": -764,
+      "width": 205,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "b9739a95236373b6",
+      "type": "text",
+      "text": "Alexis Choplain \"Hydroscope\"",
+      "x": 2585,
+      "y": -645,
+      "width": 275,
+      "height": 51
+    },
+    {
+      "id": "0c1eb094d6e8bded",
+      "type": "file",
+      "file": "Pasted image 20261213224618.png",
+      "x": 3462,
+      "y": -546,
+      "width": 400,
+      "height": 274
+    },
+    {
+      "id": "c8fa85d017ca9aae",
+      "type": "text",
+      "text": "Eusebio Sempere",
+      "x": 3580,
+      "y": -693,
+      "width": 164,
+      "height": 50
+    },
+    {
+      "id": "ef19db4b836b42b2",
+      "type": "text",
+      "text": "Brion Gysin and Ian Sommerville \"Dreamachine\"",
+      "x": 3460,
+      "y": -272,
+      "width": 402,
+      "height": 50
+    },
+    {
+      "id": "59a88c680cfbddb5",
+      "type": "file",
+      "file": "Pasted image 20261213212212.png",
+      "x": 3462,
+      "y": -960,
+      "width": 400,
+      "height": 267
+    },
+    {
+      "id": "75fa4df206033793",
+      "type": "text",
+      "text": "Pixar Zoetrope",
+      "x": 2138,
+      "y": -469,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f2a3ca60098b0ae4",
+      "type": "link",
+      "url": "https://www.youtube.com/watch?v=hLf0DTl6o-I",
+      "x": 2685,
+      "y": -1820,
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "e16d34c2cc782cec",
+      "type": "text",
+      "text": "Electronics x DLP-Link makers",
+      "x": 2869,
+      "y": -1460,
+      "width": 272,
+      "height": 50
+    },
+    {
+      "id": "c0a8b372f784c994",
+      "type": "file",
+      "file": "Pasted image 20261213224904.png",
+      "x": 3492,
+      "y": -70,
+      "width": 400,
+      "height": 257
+    },
+    {
+      "id": "359e742809a7fc00",
+      "type": "file",
+      "file": "Pasted image 20261213224256.png",
+      "x": 2985,
+      "y": -805,
+      "width": 397,
+      "height": 400
+    },
+    {
+      "id": "a032f61032d39631",
+      "type": "text",
+      "text": "Bridget Riley",
+      "x": 3121,
+      "y": -405,
+      "width": 126,
+      "height": 52
+    },
+    {
+      "id": "6a4e8176a3a08f5f",
+      "type": "file",
+      "file": "Pasted image 20261213190301.png",
+      "x": 2510,
+      "y": -539,
+      "width": 400,
+      "height": 268
+    },
+    {
+      "id": "0b20575b65dedca8",
+      "type": "text",
+      "text": "Otto Pienne \"Light Ballet\"",
+      "x": 3580,
+      "y": 187,
+      "width": 225,
+      "height": 50
+    },
+    {
+      "id": "949bd256d95fc185",
+      "type": "file",
+      "file": "Pasted image 20261213184918.png",
+      "x": 1397,
+      "y": 55,
+      "width": 399,
+      "height": 311
+    },
+    {
+      "id": "7af4f0225ff51711",
+      "type": "file",
+      "file": "Pasted image 20261213185343.png",
+      "x": 2228,
+      "y": 87,
+      "width": 400,
+      "height": 249
+    },
+    {
+      "id": "2393deb0fd0b7dba",
+      "type": "text",
+      "text": "Onionlab \"Axioma\"",
+      "x": 2303,
+      "y": 336,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "585c03126d729f97",
+      "type": "file",
+      "file": "Pasted image 20261213185300.png",
+      "x": 1797,
+      "y": -34,
+      "width": 266,
+      "height": 400
+    },
+    {
+      "id": "effc8460c663c548",
+      "type": "text",
+      "text": "The Sutherland Test",
+      "x": 1477,
+      "y": -385,
+      "width": 187,
+      "height": 50
+    },
+    {
+      "id": "46235ba6f4330cbb",
+      "type": "link",
+      "url": "https://vesm.info/home-1",
+      "x": 1420,
+      "y": -665,
+      "width": 300,
+      "height": 282
+    },
+    {
+      "id": "b540a1ec5c38bade",
+      "type": "text",
+      "text": "MID Studio \"The Particle\"",
+      "x": 2585,
+      "y": -271,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9bf56b02172423f8",
+      "type": "file",
+      "file": "Pasted image 20261123011654.png",
+      "x": 2510,
+      "y": -921,
+      "width": 400,
+      "height": 276
+    },
+    {
+      "id": "052e4cec0244cc2b",
+      "type": "file",
+      "file": "Pasted image 20261213193031.png",
+      "x": 2063,
+      "y": -769,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "470c00c5320bc8c7",
+      "type": "text",
+      "text": "Rhizomatiks \"Syn\"",
+      "x": 1672,
+      "y": 366,
+      "width": 168,
+      "height": 50
+    },
+    {
+      "id": "5885285c7152630c",
+      "type": "link",
+      "url": "https://github.com/Olsro/reddit-guides/blob/main/guides/3d-content-at-home-bestquality.md",
+      "x": 1640,
+      "y": -1740,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "3223c5ada892d7ce",
+      "type": "link",
+      "url": "https://forum.kodi.tv/showthread.php?tid=365120&page=29",
+      "x": 2040,
+      "y": -1740,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "b6ec484cb14ad716",
+      "type": "text",
+      "text": "DLP-Link open source projector community",
+      "x": 1874,
+      "y": -1340,
+      "width": 350,
+      "height": 50
+    },
+    {
+      "id": "cb06c2f3bda04a14",
+      "type": "file",
+      "file": "Pasted image 20261213185544.png",
+      "x": 2660,
+      "y": 69,
+      "width": 400,
+      "height": 267
+    },
+    {
+      "id": "eea5ad527c7ed7d4",
+      "type": "text",
+      "text": "Sally Corp. \"Sesame Street: Street Mission\"",
+      "x": 2735,
+      "y": 336,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "6b77622e842846ee",
+      "fromNode": "6f4d9dfaa64f45d9",
+      "fromSide": "left",
+      "toNode": "72f5242681404a92",
+      "toSide": "right",
+      "color": "1"
+    },
+    {
+      "id": "3ea5409bf0d243f1",
+      "fromNode": "6f4d9dfaa64f45d9",
+      "fromSide": "left",
+      "toNode": "16cc658b4ec64f34",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "ea5550e1f92f44d8",
+      "fromNode": "6f4d9dfaa64f45d9",
+      "fromSide": "bottom",
+      "toNode": "5276464fbc8a44f1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d5e5958ab468436c",
+      "fromNode": "72f5242681404a92",
+      "fromSide": "left",
+      "toNode": "9b87df74f1564e86",
+      "toSide": "right",
+      "color": "1"
+    },
+    {
+      "id": "76fb7d0fffc4498b",
+      "fromNode": "72f5242681404a92",
+      "fromSide": "left",
+      "toNode": "d8be8b1ae70142c3",
+      "toSide": "right",
+      "color": "1"
+    },
+    {
+      "id": "ed9b570852024c64",
+      "fromNode": "f41880d3947749dd",
+      "fromSide": "left",
+      "toNode": "40cbfec642b44eb4",
+      "toSide": "right",
+      "color": "1"
+    },
+    {
+      "id": "208cd0359e5a4512",
+      "fromNode": "f41880d3947749dd",
+      "fromSide": "left",
+      "toNode": "415ead4a8a964f3c",
+      "toSide": "right",
+      "color": "1"
+    },
+    {
+      "id": "393951479d7345a6",
+      "fromNode": "16cc658b4ec64f34",
+      "fromSide": "left",
+      "toNode": "012a7b1ab6644ce2",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "bdda9a8738274e88",
+      "fromNode": "16cc658b4ec64f34",
+      "fromSide": "left",
+      "toNode": "58532a5566064d01",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "0799637be2ba48d9",
+      "fromNode": "b6565d616f4c4776",
+      "fromSide": "right",
+      "toNode": "304b1d80aa0c472e",
+      "toSide": "left",
+      "color": "5"
+    },
+    {
+      "id": "bbe2682c2d5a406f",
+      "fromNode": "b6565d616f4c4776",
+      "fromSide": "bottom",
+      "toNode": "86cf3e4dbf5446a4",
+      "toSide": "top",
+      "color": "5"
+    },
+    {
+      "id": "422e926836e1404d",
+      "fromNode": "5276464fbc8a44f1",
+      "fromSide": "left",
+      "toNode": "3828b1f28b634e7b",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "bfb9e5e002614b68",
+      "fromNode": "c965861f5e1b407b",
+      "fromSide": "right",
+      "toNode": "94dea989284743a4",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "85699f6cb3ba4ff7",
+      "fromNode": "c965861f5e1b407b",
+      "fromSide": "right",
+      "toNode": "b36f80677068412c",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "68c4f151271f4a9b",
+      "fromNode": "94dea989284743a4",
+      "fromSide": "right",
+      "toNode": "3c94143e0a164486",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "f05e54346e9a4192",
+      "fromNode": "3c94143e0a164486",
+      "fromSide": "right",
+      "toNode": "cb6cf78ca9104caf",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "96f2f8bbf04c4ad6",
+      "fromNode": "3c94143e0a164486",
+      "fromSide": "right",
+      "toNode": "99d2efb78c7741d0",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "68f3830d64a60bb3",
+      "fromNode": "3c94143e0a164486",
+      "fromSide": "right",
+      "toNode": "86cf3e4dbf5446a4",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "9fcb51808e16c5dc",
+      "fromNode": "c965861f5e1b407b",
+      "fromSide": "right",
+      "toNode": "415ead4a8a964f3c",
+      "toSide": "left",
+      "color": "4",
+      "label": "Hidden tech"
+    },
+    {
+      "id": "1a05e286b24e2993",
+      "fromNode": "72f5242681404a92",
+      "fromSide": "left",
+      "toNode": "f41880d3947749dd",
+      "toSide": "right",
+      "color": "1",
+      "label": "Exposing"
+    },
+    {
+      "id": "a5dddffe269f408f",
+      "fromNode": "713c7b65ac1b4ad4",
+      "fromSide": "left",
+      "toNode": "8c3851598d6847f9",
+      "toSide": "right",
+      "color": "5"
+    },
+    {
+      "id": "da1a0bec955f3a44",
+      "fromNode": "9b87df74f1564e86",
+      "fromSide": "left",
+      "toNode": "8c3851598d6847f9",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "401f10dd76e5fc4e",
+      "fromNode": "86cf3e4dbf5446a4",
+      "fromSide": "bottom",
+      "toNode": "16cc658b4ec64f34",
+      "toSide": "bottom",
+      "color": "5",
+      "label": "Distorting"
+    },
+    {
+      "id": "0cbc5fb96bf743ed",
+      "fromNode": "b6565d616f4c4776",
+      "fromSide": "right",
+      "toNode": "1321d05bacac4ea2",
+      "toSide": "left",
+      "color": "5"
+    },
+    {
+      "id": "33451df43364478c",
+      "fromNode": "3c94143e0a164486",
+      "fromSide": "right",
+      "toNode": "d38a8a4f2a4f456e",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "2a9d9ec25e82bc10",
+      "fromNode": "e467653cec9041b1",
+      "fromSide": "right",
+      "toNode": "07d4426a98872c6a",
+      "toSide": "left",
+      "color": "3"
+    },
+    {
+      "id": "c50ade9e19d95e2d",
+      "fromNode": "e467653cec9041b1",
+      "fromSide": "right",
+      "toNode": "7c5af419b25e9113",
+      "toSide": "left",
+      "color": "3"
+    },
+    {
+      "id": "26881fd60468c3b1",
+      "fromNode": "e467653cec9041b1",
+      "fromSide": "right",
+      "toNode": "4fabf28155860ae0",
+      "toSide": "left",
+      "color": "3"
+    },
+    {
+      "id": "7c7de2b2e8416e38",
+      "fromNode": "4ea2da9dccd9d382",
+      "fromSide": "right",
+      "toNode": "e467653cec9041b1",
+      "toSide": "left",
+      "color": "3"
+    },
+    {
+      "id": "8513d678fd8e5a57",
+      "fromNode": "4ea2da9dccd9d382",
+      "fromSide": "right",
+      "toNode": "713c7b65ac1b4ad4",
+      "toSide": "top",
+      "color": "3"
+    },
+    {
+      "id": "0b871c9960911328",
+      "fromNode": "6b11c3a7af6e4e73",
+      "fromSide": "top",
+      "toNode": "28b9ae08704b231c",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "a29c83d669b05400",
+      "fromNode": "54db3dc11cf296d9",
+      "fromSide": "top",
+      "toNode": "053c3f412cb96f7b",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "71267f030b2d0fce",
+      "fromNode": "54db3dc11cf296d9",
+      "fromSide": "top",
+      "toNode": "7a1f52d1a26be338",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "03a14ff6bc4a8739",
+      "fromNode": "7a1f52d1a26be338",
+      "fromSide": "top",
+      "toNode": "7f9e649f26ddf530",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "1dd3fe66709b473f",
+      "fromNode": "bf3187012579f984",
+      "fromSide": "right",
+      "toNode": "eb979ee0c604e206",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "df62a14af62e11bb",
+      "fromNode": "8068b27a2e11de4b",
+      "fromSide": "right",
+      "toNode": "eb979ee0c604e206",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "ded4330d77484b3f",
+      "fromNode": "6af4ec596bdf7a1f",
+      "fromSide": "right",
+      "toNode": "8068b27a2e11de4b",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "0a14c1efd9be588a",
+      "fromNode": "6af4ec596bdf7a1f",
+      "fromSide": "right",
+      "toNode": "bf3187012579f984",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "501261bdfbd6e305",
+      "fromNode": "6af4ec596bdf7a1f",
+      "fromSide": "right",
+      "toNode": "78b47dbc97d0efb6",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "b7d9a30294f46b25",
+      "fromNode": "54db3dc11cf296d9",
+      "fromSide": "left",
+      "toNode": "6b11c3a7af6e4e73",
+      "toSide": "right",
+      "color": "#4b7272"
+    },
+    {
+      "id": "1bd50535208daced",
+      "fromNode": "71cf2d562d0dd56d",
+      "fromSide": "top",
+      "toNode": "6b11c3a7af6e4e73",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "f5dc7b6f57edafd7",
+      "fromNode": "54db3dc11cf296d9",
+      "fromSide": "right",
+      "toNode": "8ac39c532f320190",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "c70c0ea3ceb9f262",
+      "fromNode": "6af4ec596bdf7a1f",
+      "fromSide": "bottom",
+      "toNode": "8ef463daac44293c",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "4456dfc59aec494f",
+      "fromNode": "7a1f52d1a26be338",
+      "fromSide": "top",
+      "toNode": "28b9ae08704b231c",
+      "toSide": "top",
+      "color": "#4b7272"
+    },
+    {
+      "id": "3f0d45652c12588c",
+      "fromNode": "7a1f52d1a26be338",
+      "fromSide": "top",
+      "toNode": "51066d140a2d4fa9",
+      "toSide": "top",
+      "color": "#4b7272"
+    },
+    {
+      "id": "74751305e51f9fe5",
+      "fromNode": "6b11c3a7af6e4e73",
+      "fromSide": "top",
+      "toNode": "51066d140a2d4fa9",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "d401ee1731428532",
+      "fromNode": "6b11c3a7af6e4e73",
+      "fromSide": "top",
+      "toNode": "0179f9242818c21d",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "ab6ee92733f21952",
+      "fromNode": "6af4ec596bdf7a1f",
+      "fromSide": "bottom",
+      "toNode": "0179f9242818c21d",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "103bcdee99c37aca",
+      "fromNode": "698ca8b3f2381f6f",
+      "fromSide": "right",
+      "toNode": "6b11c3a7af6e4e73",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "265ab0102b83ff50",
+      "fromNode": "2a0a40f62439124b",
+      "fromSide": "top",
+      "toNode": "8a2681c9a49ab63c",
+      "toSide": "bottom",
+      "color": "#4b7272"
+    },
+    {
+      "id": "475958d5bddd49ff",
+      "fromNode": "8a2681c9a49ab63c",
+      "fromSide": "top",
+      "toNode": "54db3dc11cf296d9",
+      "toSide": "bottom",
+      "color": "#4b7272",
+      "label": "Contrasts"
+    },
+    {
+      "id": "e9771529b7b8a3e3",
+      "fromNode": "8fe359927b27a769",
+      "fromSide": "left",
+      "toNode": "a61e862fc5720b73",
+      "toSide": "right",
+      "color": "3"
+    },
+    {
+      "id": "5defea93eca63adf",
+      "fromNode": "a61e862fc5720b73",
+      "fromSide": "left",
+      "toNode": "f41880d3947749dd",
+      "toSide": "top",
+      "color": "3"
+    },
+    {
+      "id": "7ea2e6b76c9b7bfd",
+      "fromNode": "8fe359927b27a769",
+      "fromSide": "bottom",
+      "toNode": "e467653cec9041b1",
+      "toSide": "top",
+      "color": "3"
+    },
+    {
+      "id": "89525a4859a484e0",
+      "fromNode": "6f4d9dfaa64f45d9",
+      "fromSide": "top",
+      "toNode": "4ea2da9dccd9d382",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "f83a7d5886c2d323",
+      "fromNode": "54db3dc11cf296d9",
+      "fromSide": "right",
+      "toNode": "012a7b1ab6644ce2",
+      "toSide": "left",
+      "color": "#4b7272"
+    },
+    {
+      "id": "c7600e66f2b97c11",
+      "fromNode": "c965861f5e1b407b",
+      "fromSide": "bottom",
+      "toNode": "ba3d8b5558d29be1",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "8892881b23fe65a7",
+      "fromNode": "75d694f5595be0d4",
+      "fromSide": "bottom",
+      "toNode": "55d0ea6ca8dd913e",
+      "toSide": "top",
+      "color": "6",
+      "label": "Subverts"
+    },
+    {
+      "id": "9f45ae7404a6be70",
+      "fromNode": "1ab65e4143905a41",
+      "fromSide": "bottom",
+      "toNode": "40cbfec642b44eb4",
+      "toSide": "top",
+      "color": "6",
+      "label": "Counter-acts"
+    },
+    {
+      "id": "6c6b6847cd373b44",
+      "fromNode": "a61e862fc5720b73",
+      "fromSide": "left",
+      "toNode": "75d694f5595be0d4",
+      "toSide": "right",
+      "color": "3"
+    },
+    {
+      "id": "b2d34220da3d79ee",
+      "fromNode": "75d694f5595be0d4",
+      "fromSide": "bottom",
+      "toNode": "5a7cd080944fba9a",
+      "toSide": "top",
+      "color": "6"
+    },
+    {
+      "id": "d1a2c3770aceec33",
+      "fromNode": "75d694f5595be0d4",
+      "fromSide": "bottom",
+      "toNode": "1ab65e4143905a41",
+      "toSide": "right",
+      "color": "6"
+    },
+    {
+      "id": "464423615caeab39",
+      "fromNode": "5a7cd080944fba9a",
+      "fromSide": "bottom",
+      "toNode": "1e81be8490f3faf7",
+      "toSide": "top",
+      "color": "6"
+    }
+  ]
+}
