@@ -1,6 +1,8 @@
 Hace unos años, tenía mi Nintendo Switch y mi Nintendo 3DS olvidadas en un cajón, acumulando polvo. Entonces las pirateé, siguiendo guías y exploits rarísimos, casi arcanos: en esa época, para piratear la 3DS tenías que dibujar una secuencia de píxeles concreta en la app de dibujo *Flipnote*, que al copiarse sobre otra página ejecutaba los píxeles como bitcode y hackeaba la aplicación desde dentro. Se sentía como lanzar un hechizo, dibujar un pentagrama binario que abría la puerta a infinitas posibilidades fuera del camino marcado.
 
-De repente, volví a jugar con ellas y a sacarles partido. Ese proceso rompió la barrera invisible entre usuario y máquina. Me sentía orgulloso de haber sabido modificarlas, de haberlas customizado y de experimentar con ellas exactamente como yo quisiera.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QwhTCJVW6j8?si=GnlxjNwSTauw-73p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+De repente, volví a jugar con ellas y a sacarles partido. Ese proceso rompió la barrera invisible entre el usuario y las entrañas de la máquina. Me sentía orgulloso de haber sabido modificarlas, de haberlas customizado y de experimentar con ellas exactamente como yo quisiera.
 
 Lo mismo con mi teléfono móvil, una rareza descatalogada con pantalla e-ink que me llegó sin embalaje, con una rom china que tuve que reemplazar por un fork de LineageOS que una base minúscula pero dedicada sigue manteniendo. O el proyector, comprado por wallapop a un belga por una veinteava parte de su precio y reparado por mí, lo cual hizo que le cogiera tanto cariño que fue el punto de partida de mi TFM.
 
