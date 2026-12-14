@@ -1,6 +1,8 @@
 > **Realidad disminuida** es un concepto vinculado al campo de la [**Realidad virtual**](https://es.wikipedia.org/wiki/Realidad_virtual) que fue acuñado para referir al estudio y desarrollo de tecnología capaz de filtrar la información que recibimos a través de nuestros sentidos al momento de percibir la realidad.
 
-Esa es la definición de Wikipedia de la Realidad Disminuida, al menos hasta que la página fue borrada por un editor que la consideró "vandalismo". No obstante, la considero muy amplia para la forma que realmente toma en los artículos académicos: por lo que he encontrado, suele reducirse a lo que considero una variación de la Realidad Aumentada, pero eliminando objetos mediante técnicas de visión por computador. Además, por ser de esta manera, necesitan de un visor de Realidad Mixta, es decir, con pantalla opaca para dibujar estos "parches" sobre el feed de una cámara.
+Esa es la definición de Wikipedia de la Realidad Disminuida, al menos hasta que la página fue borrada por un editor que la consideró "vandalismo". Efectivamente, ya hace décadas que se investiga un concepto parecido al que creíamos haber inventado con la Realidad Reducida.
+
+No obstante, considero la definición anterior muy amplia para la forma que realmente toma en los artículos académicos: por lo que he encontrado, suele reducirse a una variación de la Realidad Aumentada, pero eliminando objetos tapándolos mediante técnicas de visión por computador. Además, por ser de esta manera, necesitan de un visor de Realidad Mixta, es decir, con pantalla opaca para dibujar estos "parches" sobre el feed de una cámara.
 
 La Realidad Disminuida puede ser útil para muchas aplicaciones. Si es lo suficientemente avanzada, puede camuflar equipo físico necesario para la producción de efectos hápticos, haciendo que la experiencia del visitante sea más pulida. Probablemente sea más útil en tándem con la realidad mixta para mostrar ciertas cosas y ocultar otras.
 

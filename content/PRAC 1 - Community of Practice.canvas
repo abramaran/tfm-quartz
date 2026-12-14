@@ -154,66 +154,6 @@
       "color": "#4b7272"
     },
     {
-      "id": "72f5242681404a92",
-      "type": "text",
-      "text": "Learning",
-      "x": -250,
-      "y": -150,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
-      "id": "9b87df74f1564e86",
-      "type": "text",
-      "text": "Tech for good",
-      "x": -500,
-      "y": -50,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
-      "id": "d8be8b1ae70142c3",
-      "type": "text",
-      "text": "Open Source",
-      "x": -500,
-      "y": 50,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
-      "id": "f41880d3947749dd",
-      "type": "text",
-      "text": "Conspiracy",
-      "x": -660,
-      "y": -150,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
-      "id": "415ead4a8a964f3c",
-      "type": "text",
-      "text": "Digital surveillance",
-      "x": -1020,
-      "y": -110,
-      "width": 220,
-      "height": 60,
-      "color": "1"
-    },
-    {
-      "id": "40cbfec642b44eb4",
-      "type": "text",
-      "text": "Hyperaesthesia",
-      "x": -960,
-      "y": -210,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
       "id": "8a2681c9a49ab63c",
       "type": "text",
       "text": "Low-high tech",
@@ -254,66 +194,6 @@
       "color": "#4b7272"
     },
     {
-      "id": "6b11c3a7af6e4e73",
-      "type": "text",
-      "text": "Gen X Soft Club",
-      "x": -1848,
-      "y": -37,
-      "width": 203,
-      "height": 60,
-      "color": "#4b7272"
-    },
-    {
-      "id": "16cc658b4ec64f34",
-      "type": "text",
-      "text": "Body perception",
-      "x": -250,
-      "y": 150,
-      "width": 165,
-      "height": 60,
-      "color": "2"
-    },
-    {
-      "id": "6f4d9dfaa64f45d9",
-      "type": "text",
-      "text": "CURIOSITY",
-      "x": -15,
-      "y": -20,
-      "width": 160,
-      "height": 60,
-      "color": "#ff0000"
-    },
-    {
-      "id": "012a7b1ab6644ce2",
-      "type": "text",
-      "text": "Fashion",
-      "x": -500,
-      "y": 150,
-      "width": 160,
-      "height": 60,
-      "color": "2"
-    },
-    {
-      "id": "58532a5566064d01",
-      "type": "text",
-      "text": "Tool as extension of self",
-      "x": -550,
-      "y": 260,
-      "width": 210,
-      "height": 60,
-      "color": "2"
-    },
-    {
-      "id": "8c3851598d6847f9",
-      "type": "text",
-      "text": "Net-art",
-      "x": -800,
-      "y": 10,
-      "width": 160,
-      "height": 60,
-      "color": "1"
-    },
-    {
       "id": "28b9ae08704b231c",
       "type": "text",
       "text": "Soft shadows",
@@ -340,6 +220,16 @@
       "x": -1617,
       "y": 252,
       "width": 173,
+      "height": 60,
+      "color": "#4b7272"
+    },
+    {
+      "id": "6b11c3a7af6e4e73",
+      "type": "text",
+      "text": "Gen X Soft Club",
+      "x": -1848,
+      "y": -37,
+      "width": 203,
       "height": 60,
       "color": "#4b7272"
     },
@@ -404,26 +294,6 @@
       "color": "#4b7272"
     },
     {
-      "id": "7c5af419b25e9113",
-      "type": "text",
-      "text": "Event score",
-      "x": 1020,
-      "y": -431,
-      "width": 121,
-      "height": 60,
-      "color": "3"
-    },
-    {
-      "id": "4fabf28155860ae0",
-      "type": "text",
-      "text": "Happening",
-      "x": 1020,
-      "y": -331,
-      "width": 121,
-      "height": 60,
-      "color": "3"
-    },
-    {
       "id": "78b47dbc97d0efb6",
       "type": "text",
       "text": "Aluminum",
@@ -442,6 +312,404 @@
       "width": 86,
       "height": 60,
       "color": "#4b7272"
+    },
+    {
+      "id": "72f5242681404a92",
+      "type": "text",
+      "text": "Learning",
+      "x": -250,
+      "y": -150,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "9b87df74f1564e86",
+      "type": "text",
+      "text": "Tech for good",
+      "x": -500,
+      "y": -50,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "d8be8b1ae70142c3",
+      "type": "text",
+      "text": "Open Source",
+      "x": -500,
+      "y": 50,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "99d2efb78c7741d0",
+      "type": "text",
+      "text": "Holography",
+      "x": -73,
+      "y": 1000,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "3c94143e0a164486",
+      "type": "text",
+      "text": "Volumetric",
+      "x": -343,
+      "y": 770,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "cb6cf78ca9104caf",
+      "type": "text",
+      "text": "Lenticular film",
+      "x": -73,
+      "y": 900,
+      "width": 165,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "d38a8a4f2a4f456e",
+      "type": "text",
+      "text": "3D-projection",
+      "x": -73,
+      "y": 800,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "75d694f5595be0d4",
+      "type": "text",
+      "text": "Reduced Reality",
+      "x": -492,
+      "y": -920,
+      "width": 169,
+      "height": 54,
+      "color": "6"
+    },
+    {
+      "id": "55d0ea6ca8dd913e",
+      "type": "text",
+      "text": "Augmented Reality",
+      "x": -496,
+      "y": -739,
+      "width": 173,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "16cc658b4ec64f34",
+      "type": "text",
+      "text": "Body perception",
+      "x": -250,
+      "y": 150,
+      "width": 165,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "6f4d9dfaa64f45d9",
+      "type": "text",
+      "text": "CURIOSITY",
+      "x": -15,
+      "y": -20,
+      "width": 160,
+      "height": 60,
+      "color": "#ff0000"
+    },
+    {
+      "id": "012a7b1ab6644ce2",
+      "type": "text",
+      "text": "Fashion",
+      "x": -500,
+      "y": 150,
+      "width": 160,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "58532a5566064d01",
+      "type": "text",
+      "text": "Tool as extension of self",
+      "x": -550,
+      "y": 260,
+      "width": 210,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "1ab65e4143905a41",
+      "type": "text",
+      "text": "Sensory deprivation",
+      "x": -465,
+      "y": -629,
+      "width": 198,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "id": "1e81be8490f3faf7",
+      "type": "text",
+      "text": "Op-Art",
+      "x": -199,
+      "y": -631,
+      "width": 104,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "5a7cd080944fba9a",
+      "type": "text",
+      "text": "Stroboscopic effect",
+      "x": -249,
+      "y": -764,
+      "width": 205,
+      "height": 50,
+      "color": "6"
+    },
+    {
+      "id": "c965861f5e1b407b",
+      "type": "text",
+      "text": "MAGIC",
+      "x": -913,
+      "y": 870,
+      "width": 160,
+      "height": 60,
+      "color": "#00ff00"
+    },
+    {
+      "id": "b36f80677068412c",
+      "type": "text",
+      "text": "Unexpected cause-effect",
+      "x": -646,
+      "y": 870,
+      "width": 253,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "f41880d3947749dd",
+      "type": "text",
+      "text": "Conspiracy",
+      "x": -660,
+      "y": -150,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "415ead4a8a964f3c",
+      "type": "text",
+      "text": "Digital surveillance",
+      "x": -1020,
+      "y": -110,
+      "width": 220,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "40cbfec642b44eb4",
+      "type": "text",
+      "text": "Hyperaesthesia",
+      "x": -960,
+      "y": -210,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "8c3851598d6847f9",
+      "type": "text",
+      "text": "Net-art",
+      "x": -800,
+      "y": 10,
+      "width": 160,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "ba3d8b5558d29be1",
+      "type": "text",
+      "text": "Glitch in reality",
+      "x": -646,
+      "y": 970,
+      "width": 253,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "3828b1f28b634e7b",
+      "type": "text",
+      "text": "What seems forbidden",
+      "x": -543,
+      "y": 570,
+      "width": 220,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "94dea989284743a4",
+      "type": "text",
+      "text": "Perception",
+      "x": -643,
+      "y": 770,
+      "width": 160,
+      "height": 60,
+      "color": "4"
+    },
+    {
+      "id": "5276464fbc8a44f1",
+      "type": "text",
+      "text": "Break-preconceptions",
+      "x": -243,
+      "y": 570,
+      "width": 220,
+      "height": 60,
+      "color": "2"
+    },
+    {
+      "id": "052e4cec0244cc2b",
+      "type": "file",
+      "file": "Assets/Pasted image 20261213193031.png",
+      "x": 2063,
+      "y": -769,
+      "width": 400,
+      "height": 300
+    },
+    {
+      "id": "949bd256d95fc185",
+      "type": "file",
+      "file": "Assets/Pasted image 20261213184918.png",
+      "x": 1397,
+      "y": 55,
+      "width": 399,
+      "height": 311
+    },
+    {
+      "id": "75fa4df206033793",
+      "type": "text",
+      "text": "Pixar Zoetrope",
+      "x": 2138,
+      "y": -469,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "585c03126d729f97",
+      "type": "file",
+      "file": "Assets/Pasted image 20261213185300.png",
+      "x": 1797,
+      "y": -34,
+      "width": 266,
+      "height": 400
+    },
+    {
+      "id": "effc8460c663c548",
+      "type": "text",
+      "text": "The Sutherland Test",
+      "x": 1477,
+      "y": -385,
+      "width": 187,
+      "height": 50
+    },
+    {
+      "id": "46235ba6f4330cbb",
+      "type": "link",
+      "url": "https://vesm.info/home-1",
+      "x": 1420,
+      "y": -665,
+      "width": 300,
+      "height": 282
+    },
+    {
+      "id": "470c00c5320bc8c7",
+      "type": "text",
+      "text": "Rhizomatiks \"Syn\"",
+      "x": 1672,
+      "y": 366,
+      "width": 168,
+      "height": 50
+    },
+    {
+      "id": "f2a3ca60098b0ae4",
+      "type": "link",
+      "url": "https://www.youtube.com/watch?v=hLf0DTl6o-I",
+      "x": 2685,
+      "y": -1820,
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "713c7b65ac1b4ad4",
+      "type": "text",
+      "text": "Multiplayer",
+      "x": 600,
+      "y": 50,
+      "width": 160,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "0b20575b65dedca8",
+      "type": "text",
+      "text": "Otto Pienne \"Light Ballet\"",
+      "x": 3580,
+      "y": 187,
+      "width": 225,
+      "height": 50
+    },
+    {
+      "id": "5885285c7152630c",
+      "type": "link",
+      "url": "https://github.com/Olsro/reddit-guides/blob/main/guides/3d-content-at-home-bestquality.md",
+      "x": 1640,
+      "y": -1740,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "3223c5ada892d7ce",
+      "type": "link",
+      "url": "https://forum.kodi.tv/showthread.php?tid=365120&page=29",
+      "x": 2040,
+      "y": -1740,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "b6ec484cb14ad716",
+      "type": "text",
+      "text": "DLP-Link open source projector community",
+      "x": 1874,
+      "y": -1340,
+      "width": 350,
+      "height": 50
+    },
+    {
+      "id": "7c5af419b25e9113",
+      "type": "text",
+      "text": "Event score",
+      "x": 1020,
+      "y": -431,
+      "width": 121,
+      "height": 60,
+      "color": "3"
+    },
+    {
+      "id": "4fabf28155860ae0",
+      "type": "text",
+      "text": "Happening",
+      "x": 1020,
+      "y": -331,
+      "width": 121,
+      "height": 60,
+      "color": "3"
     },
     {
       "id": "1321d05bacac4ea2",
@@ -469,16 +737,6 @@
       "text": "Theater",
       "x": 900,
       "y": 250,
-      "width": 160,
-      "height": 60,
-      "color": "5"
-    },
-    {
-      "id": "713c7b65ac1b4ad4",
-      "type": "text",
-      "text": "Multiplayer",
-      "x": 600,
-      "y": 50,
       "width": 160,
       "height": 60,
       "color": "5"
@@ -544,156 +802,6 @@
       "color": "3"
     },
     {
-      "id": "99d2efb78c7741d0",
-      "type": "text",
-      "text": "Holography",
-      "x": -73,
-      "y": 1000,
-      "width": 160,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "3c94143e0a164486",
-      "type": "text",
-      "text": "Volumetric",
-      "x": -343,
-      "y": 770,
-      "width": 160,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "cb6cf78ca9104caf",
-      "type": "text",
-      "text": "Lenticular film",
-      "x": -73,
-      "y": 900,
-      "width": 165,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "d38a8a4f2a4f456e",
-      "type": "text",
-      "text": "3D-projection",
-      "x": -73,
-      "y": 800,
-      "width": 160,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "75d694f5595be0d4",
-      "type": "text",
-      "text": "Reduced Reality",
-      "x": -492,
-      "y": -920,
-      "width": 169,
-      "height": 54,
-      "color": "6"
-    },
-    {
-      "id": "55d0ea6ca8dd913e",
-      "type": "text",
-      "text": "Augmented Reality",
-      "x": -496,
-      "y": -739,
-      "width": 173,
-      "height": 50,
-      "color": "6"
-    },
-    {
-      "id": "1ab65e4143905a41",
-      "type": "text",
-      "text": "Sensory deprivation",
-      "x": -465,
-      "y": -629,
-      "width": 198,
-      "height": 60,
-      "color": "6"
-    },
-    {
-      "id": "1e81be8490f3faf7",
-      "type": "text",
-      "text": "Op-Art",
-      "x": -199,
-      "y": -631,
-      "width": 104,
-      "height": 50,
-      "color": "6"
-    },
-    {
-      "id": "5a7cd080944fba9a",
-      "type": "text",
-      "text": "Stroboscopic effect",
-      "x": -249,
-      "y": -764,
-      "width": 205,
-      "height": 50,
-      "color": "6"
-    },
-    {
-      "id": "c965861f5e1b407b",
-      "type": "text",
-      "text": "MAGIC",
-      "x": -913,
-      "y": 870,
-      "width": 160,
-      "height": 60,
-      "color": "#00ff00"
-    },
-    {
-      "id": "b36f80677068412c",
-      "type": "text",
-      "text": "Unexpected cause-effect",
-      "x": -646,
-      "y": 870,
-      "width": 253,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "ba3d8b5558d29be1",
-      "type": "text",
-      "text": "Glitch in reality",
-      "x": -646,
-      "y": 970,
-      "width": 253,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "3828b1f28b634e7b",
-      "type": "text",
-      "text": "What seems forbidden",
-      "x": -543,
-      "y": 570,
-      "width": 220,
-      "height": 60,
-      "color": "2"
-    },
-    {
-      "id": "94dea989284743a4",
-      "type": "text",
-      "text": "Perception",
-      "x": -643,
-      "y": 770,
-      "width": 160,
-      "height": 60,
-      "color": "4"
-    },
-    {
-      "id": "5276464fbc8a44f1",
-      "type": "text",
-      "text": "Break-preconceptions",
-      "x": -243,
-      "y": 570,
-      "width": 220,
-      "height": 60,
-      "color": "2"
-    },
-    {
       "id": "e16d34c2cc782cec",
       "type": "text",
       "text": "Electronics x DLP-Link makers",
@@ -719,6 +827,33 @@
       "y": -70,
       "width": 400,
       "height": 257
+    },
+    {
+      "id": "b9739a95236373b6",
+      "type": "text",
+      "text": "Alexis Choplain \"Hydroscope\"",
+      "x": 2585,
+      "y": -645,
+      "width": 275,
+      "height": 51
+    },
+    {
+      "id": "0c1eb094d6e8bded",
+      "type": "file",
+      "file": "Assets/Pasted image 20261213224618.png",
+      "x": 3462,
+      "y": -546,
+      "width": 400,
+      "height": 274
+    },
+    {
+      "id": "a032f61032d39631",
+      "type": "text",
+      "text": "Bridget Riley",
+      "x": 3121,
+      "y": -405,
+      "width": 126,
+      "height": 52
     },
     {
       "id": "eea5ad527c7ed7d4",
@@ -757,42 +892,6 @@
       "height": 267
     },
     {
-      "id": "b9739a95236373b6",
-      "type": "text",
-      "text": "Alexis Choplain \"Hydroscope\"",
-      "x": 2585,
-      "y": -645,
-      "width": 275,
-      "height": 51
-    },
-    {
-      "id": "0c1eb094d6e8bded",
-      "type": "file",
-      "file": "Assets/Pasted image 20261213224618.png",
-      "x": 3462,
-      "y": -546,
-      "width": 400,
-      "height": 274
-    },
-    {
-      "id": "c8fa85d017ca9aae",
-      "type": "text",
-      "text": "Eusebio Sempere",
-      "x": 3580,
-      "y": -693,
-      "width": 164,
-      "height": 50
-    },
-    {
-      "id": "a032f61032d39631",
-      "type": "text",
-      "text": "Bridget Riley",
-      "x": 3121,
-      "y": -405,
-      "width": 126,
-      "height": 52
-    },
-    {
       "id": "6a4e8176a3a08f5f",
       "type": "file",
       "file": "Assets/Pasted image 20261213190301.png",
@@ -829,120 +928,21 @@
       "height": 50
     },
     {
-      "id": "052e4cec0244cc2b",
-      "type": "file",
-      "file": "Assets/Pasted image 20261213193031.png",
-      "x": 2063,
-      "y": -769,
-      "width": 400,
-      "height": 300
-    },
-    {
-      "id": "949bd256d95fc185",
-      "type": "file",
-      "file": "Assets/Pasted image 20261213184918.png",
-      "x": 1397,
-      "y": 55,
-      "width": 399,
-      "height": 311
-    },
-    {
-      "id": "75fa4df206033793",
-      "type": "text",
-      "text": "Pixar Zoetrope",
-      "x": 2138,
-      "y": -469,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "0b20575b65dedca8",
-      "type": "text",
-      "text": "Otto Pienne \"Light Ballet\"",
-      "x": 3580,
-      "y": 187,
-      "width": 225,
-      "height": 50
-    },
-    {
-      "id": "585c03126d729f97",
-      "type": "file",
-      "file": "Assets/Pasted image 20261213185300.png",
-      "x": 1797,
-      "y": -34,
-      "width": 266,
-      "height": 400
-    },
-    {
-      "id": "effc8460c663c548",
-      "type": "text",
-      "text": "The Sutherland Test",
-      "x": 1477,
-      "y": -385,
-      "width": 187,
-      "height": 50
-    },
-    {
-      "id": "46235ba6f4330cbb",
-      "type": "link",
-      "url": "https://vesm.info/home-1",
-      "x": 1420,
-      "y": -665,
-      "width": 300,
-      "height": 282
-    },
-    {
-      "id": "470c00c5320bc8c7",
-      "type": "text",
-      "text": "Rhizomatiks \"Syn\"",
-      "x": 1672,
-      "y": 366,
-      "width": 168,
-      "height": 50
-    },
-    {
       "id": "59a88c680cfbddb5",
       "type": "file",
       "file": "Assets/Pasted image 20261213212212.png",
       "x": 3462,
-      "y": -960,
+      "y": -922,
       "width": 400,
       "height": 267
     },
     {
-      "id": "f2a3ca60098b0ae4",
-      "type": "link",
-      "url": "https://www.youtube.com/watch?v=hLf0DTl6o-I",
-      "x": 2685,
-      "y": -1820,
-      "width": 640,
-      "height": 360
-    },
-    {
-      "id": "5885285c7152630c",
-      "type": "link",
-      "url": "https://github.com/Olsro/reddit-guides/blob/main/guides/3d-content-at-home-bestquality.md",
-      "x": 1640,
-      "y": -1740,
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "3223c5ada892d7ce",
-      "type": "link",
-      "url": "https://forum.kodi.tv/showthread.php?tid=365120&page=29",
-      "x": 2040,
-      "y": -1740,
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "b6ec484cb14ad716",
+      "id": "c8fa85d017ca9aae",
       "type": "text",
-      "text": "DLP-Link open source projector community",
-      "x": 1874,
-      "y": -1340,
-      "width": 350,
+      "text": "Eusebio Sempere",
+      "x": 3580,
+      "y": -655,
+      "width": 164,
       "height": 50
     }
   ],

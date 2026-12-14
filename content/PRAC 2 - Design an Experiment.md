@@ -1,13 +1,3 @@
-> Design an Experiment to define your empiric field. It helps you discover something about your research object. Don't aim to produce a finished artwork. Follow these three steps:  
->   
-> Identify a specific aspect of your research object that you want to engage with and propose a practical action, intervention or situation that allows you to explore it.  
->   
-> Identify the materials, tools, technologies, processes or conditions involved and describe what you hope to discover, experience or understand, without assuming what the outcome will be.  
->   
-> Identify what you could observe, document or reflect on during and after the experiment.  
->   
-> **It has to be something you didn't submitted before in other modules**.
-
 El primer experimento de mi TFM va a ser una prueba de concepto de cómo trasladar el efecto estroboscópico a un soporte físico. En lugar de utilizar una pantalla o agua, cosas que ya están muy vistas, quiero utilizar motores.
 
 La idea es construir una base con un motor que gire un objeto muy rápido y verificar que, sincronizando el giro con el parpadeo de las [[DLP-link glasses]], pueda producirse el efecto estroboscópico.
